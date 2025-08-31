@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DevHabit.Api", "src\DevHabit.Api\DevHabit.Api.csproj", "{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{F1862A91-3370-41B8-91D8-203B1F2B6C5C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{98DB4138-CC1A-4A4C-B56C-12E966B2C753}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		Directory.Build.props = Directory.Build.props
+		Directory.Build.targets = Directory.Build.targets
+		Directory.Packages.props = Directory.Packages.props
+	EndProjectSection
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{055A0321-1255-467E-97A3-C406BB1A5208}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{055A0321-1255-467E-97A3-C406BB1A5208}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{055A0321-1255-467E-97A3-C406BB1A5208}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{055A0321-1255-467E-97A3-C406BB1A5208}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{055A0321-1255-467E-97A3-C406BB1A5208}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{65F9CCCF-7D94-4C8D-B2D7-2E0B1232321B} = {F1862A91-3370-41B8-91D8-203B1F2B6C5C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCA520FA-7401-4B81-B0CF-3EDA1894DC53}
+	EndGlobalSection
+EndGlobal

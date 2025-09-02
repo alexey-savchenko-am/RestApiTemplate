@@ -1,3 +1,7 @@
+using DevHabit.Api.Database;
+using DevHabit.Api.Extensions;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Migrations;
 using OpenTelemetry;
 using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
@@ -6,6 +10,14 @@ using OpenTelemetry.Trace;
 var builder = WebApplication.CreateBuilder(args);
 
 IServiceCollection services = builder.Services;
+
+services.AddDbContext<ApplicationDbContext>(options =>
+    options
+        .UseNpgsql(
+            builder.Configuration.GetConnectionString("Database"),
+            npgSqlOptions => npgSqlOptions.MigrationsHistoryTable(HistoryRepository.DefaultTableName, Schemas.Application))
+        .UseSnakeCaseNamingConvention()
+);
 
 services.AddControllers();
 services.AddEndpointsApiExplorer();
@@ -32,6 +44,8 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
+
+    await app.ApplyMigrationsAsync();
 }
 
 app.UseHttpsRedirection();

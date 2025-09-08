@@ -1,3 +1,3 @@
 # RestApiTemplate
 
-Template project for REST api
+Template project for REST api.
